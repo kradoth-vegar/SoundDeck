@@ -1,0 +1,7 @@
+{
+  "version": "1.8.0",
+  "url": "https://raw.githubusercontent.com/kradoth-vegar/SoundDeck/main/releases/SoundDeck-Setup-1.8.0.exe",
+  "sha256": "26adc9235de4e7c8082bc13f806ba2ed7215311f1d4b3db2f0b39c2c32fd90c9",
+  "size": 486234,
+  "notes": "- Update button: SoundDeck checks for new versions and updates itself with one click\n- \"Open OBS\" button when OBS isn't running\n- Opens without a white flash\n- Waits for OBS to finish starting before loading its sources\n- Setup guide for first-time users; capture card section only when a card is connected\n- Uninstaller can also remove VB-CABLE"
+}
