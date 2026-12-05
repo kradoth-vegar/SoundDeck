@@ -4,7 +4,7 @@ A mixer for Windows: every app, your output and microphone, a capture card (like
 
 ## Download
 
-**[Download the latest installer](https://raw.githubusercontent.com/kradoth-vegar/SoundDeck/main/releases/SoundDeck-Setup-1.8.1.exe)** – Windows 10 (2004) or Windows 11.
+**[Download the latest installer](https://raw.githubusercontent.com/kradoth-vegar/SoundDeck/main/releases/SoundDeck-Setup-1.8.2.exe)** – Windows 10 (2004) or Windows 11.
 
 Windows SmartScreen may warn because the installer isn't signed: click **More info → Run anyway**.
 

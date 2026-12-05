@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "url": "https://raw.githubusercontent.com/kradoth-vegar/SoundDeck/main/releases/SoundDeck-Setup-1.8.1.exe",
-  "sha256": "dad82a7dabc6db727b67edb4db2ad7497c61244457c64b97ed01dd78ef29cafb",
-  "size": 486441,
-  "notes": "- Fixed: the links at the bottom of the window no longer overlap when the window is narrow"
+  "version": "1.8.2",
+  "url": "https://raw.githubusercontent.com/kradoth-vegar/SoundDeck/main/releases/SoundDeck-Setup-1.8.2.exe",
+  "sha256": "7062a1a4f609f3ff08ec740f5190fe663b8e12ddc7278fb669568b361f0d9155",
+  "size": 486524,
+  "notes": "- Fixed: the links at the bottom of the window were misplaced in 1.8.1\n- Listen mode recovers by itself after the headset is switched off and on again"
 }
